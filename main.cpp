@@ -1,11 +1,6 @@
 #include <iostream>
 
 int main() {
-    std::cout << "Lab 5: Version control with Git\n";
-#if defined(_WIN32)
-    std::cout << "Platform: Windows\n";
-#else
-    std::cout << "Platform: Unix/Linux/macOS\n";
-#endif
+    std::cout << "Branch no-windows: Linux/macOS only\n";
     return 0;
 }
